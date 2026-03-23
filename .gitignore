@@ -1,0 +1,30 @@
+# Models
+*.gguf
+*.bin
+*.safetensors
+models/
+
+# Android
+*.apk
+*.aab
+.gradle/
+build/
+local.properties
+
+# iOS
+*.xcworkspace
+*.xcuserdata
+Pods/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+.env.local
